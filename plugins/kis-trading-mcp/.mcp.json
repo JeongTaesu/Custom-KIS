@@ -1,0 +1,16 @@
+{
+  "mcp_servers": {
+    "kis_trading_mcp": {
+      "command": "uv",
+      "args": ["run", "server.py"],
+      "cwd": ".",
+      "env": {
+        "ENV": "codex"
+      },
+      "startup_timeout_sec": 180,
+      "tool_timeout_sec": 120,
+      "enabled": true,
+      "default_tools_approval_mode": "prompt"
+    }
+  }
+}

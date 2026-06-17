@@ -1,0 +1,25 @@
+{
+  "name": "kis-trading-mcp",
+  "version": "0.1.0",
+  "description": "Korea Investment Securities Open API trading MCP plugin for Codex.",
+  "author": {
+    "name": "Korea Investment Securities / packaged for Codex"
+  },
+  "license": "See upstream project license",
+  "keywords": ["mcp", "codex", "kis", "korea-investment", "trading", "stock-api"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "KIS Trading MCP",
+    "shortDescription": "Call KIS Open API MCP tools for market data and trading workflows.",
+    "longDescription": "A Codex plugin wrapper around the KIS Trading MCP server. It exposes KIS Open API categories such as domestic stocks, overseas stocks, bonds, futures/options, ETF/ETN, ELW, and authentication tools.",
+    "developerName": "Korea Investment Securities / packaged for Codex",
+    "category": "Developer Tools",
+    "capabilities": ["Read", "Write"],
+    "websiteURL": "https://github.com/koreainvestment/open-trading-api",
+    "defaultPrompt": [
+      "삼성전자 현재가를 조회해줘.",
+      "국내주식 잔고 조회에 필요한 KIS API 파라미터를 확인해줘."
+    ]
+  }
+}

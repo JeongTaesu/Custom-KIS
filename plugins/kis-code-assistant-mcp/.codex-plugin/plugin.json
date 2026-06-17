@@ -1,0 +1,25 @@
+{
+  "name": "kis-code-assistant-mcp",
+  "version": "0.1.0",
+  "description": "Korea Investment Securities Open API code-generation assistant MCP plugin for Codex.",
+  "author": {
+    "name": "Korea Investment Securities / packaged for Codex"
+  },
+  "license": "See upstream project license",
+  "keywords": ["mcp", "codex", "kis", "korea-investment", "openapi", "code-generation"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "KIS Code Assistant MCP",
+    "shortDescription": "Search KIS Open API metadata and generate sample code.",
+    "longDescription": "A Codex plugin wrapper around the KIS Code Assistant MCP server. It searches KIS Open API metadata, reads sample source references, and helps generate Python sample code from natural language requests.",
+    "developerName": "Korea Investment Securities / packaged for Codex",
+    "category": "Developer Tools",
+    "capabilities": ["Read", "Write"],
+    "websiteURL": "https://github.com/koreainvestment/open-trading-api",
+    "defaultPrompt": [
+      "한국투자증권 API로 삼성전자 현재가 조회 Python 샘플코드를 만들어줘.",
+      "KIS API 요청을 분석해서 필요한 카테고리, 파라미터, 샘플 코드를 생성해줘."
+    ]
+  }
+}
