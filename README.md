@@ -50,7 +50,7 @@ brew install uv
 Replace `JeongTaesu/Custom-MCP` with your GitHub repository if you publish this package under another repo.
 
 ```bash
-codex plugin marketplace add JeongTaesu/Custom-MCP --ref main
+codex plugin marketplace add JeongTaesu/Custom-KIS --ref main
 ```
 
 The marketplace name is:
